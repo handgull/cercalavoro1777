@@ -1,0 +1,17 @@
+{
+  "file_vietati": [
+    "[sS][tT][aA][tT][oO].[mM][dD]",
+    "[tT][rR][aA][cC][kK][eE][rR]_[cC][aA][nN][dD][iI][dD][aA][tT][uU][rR][eE]*.[xX][lL][sS][xX]",
+    "[tT][oO][kK][eE][nN].[tT][xX][tT]",
+    "*.[pP][dD][fF]"
+  ],
+  "non_guardare": ["guida/guida.pdf"],
+  "perche": {
+    "parentesi quadre": "il confronto dei nomi distingue le maiuscole: [pP] vuol dire «p o P», così CV.PDF scatta come cv.pdf",
+    "STATO.md": "lo stato personale di chi cerca lavoro: resta sul suo PC",
+    "Tracker_candidature*.xlsx": "il tracker personale delle candidature",
+    "token.txt": "un gettone di accesso non entra mai",
+    "*.pdf": "un PDF nuovo il controllo non lo legge, e qui spesso è un curriculum: lo guarda chi unisce",
+    "guida/guida.pdf": "la guida impaginata già presente: non si legge, quindi una sua modifica va guardata a mano"
+  }
+}
