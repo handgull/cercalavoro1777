@@ -27,7 +27,7 @@ Se non sai in che ambito cercare, parti da [`kit/08_Prompt_intervista.md`](kit/0
 - **Decidi tu.** L'assistente cerca, filtra, scrive e registra; nessun invio parte senza il tuo sì.
 - **Solo fatti veri.** Nelle candidature niente esperienze dedotte o numeri non verificati.
 - **Numeri prima delle opinioni.** Un registro con i canali (portali, mail a freddo, contatti) dice cosa funziona davvero.
-- **Privacy.** Tutto resta sul tuo PC. Non copiare nei tuoi testi i link e i risultati di altri (compresi quelli negli esempi).
+- **Privacy.** I tuoi file restano sul tuo PC: la guida, il kit e lo strumento dei link non raccolgono niente e non mandano niente a chi mantiene il progetto. Due cose però escono, ed è giusto saperlo: ciò che dai al tuo assistente AI va al servizio che lo fornisce, con le sue regole; e `verifica_link.py` contatta i siti che controlla e, per i domini non noti, chiede da quanto esistono a un servizio pubblico ([dettagli](SECURITY.md#che-cosa-lo-strumento-contatta)). Non copiare nei tuoi testi i link e i risultati di altri (compresi quelli negli esempi).
 
 ## Contribuire
 
