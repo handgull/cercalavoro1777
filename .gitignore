@@ -1,18 +1,9 @@
-# segreti e dati locali del bot
-token.txt
-**/dati/messaggi/
-**/dati/quarantena/
-**/dati/*.json
-**/dati/*.jsonl
-**/dati/*.md
-**/dati/battito.txt
-**/outbox/
-**/log/
-**/condivisi/
-__pycache__/
-*.pyc
 # file personali da non pubblicare mai
 STATO.md
 Tracker_candidature*.xlsx
+token.txt
+# file di Python e di sistema
+__pycache__/
+*.pyc
 .DS_Store
 Thumbs.db

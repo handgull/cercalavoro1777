@@ -41,7 +41,7 @@ Una pull request che cambia `.github/` va letta con più attenzione: i controlli
 Per provare il controllo dei dati personali sul tuo PC prima di aprire la pull request (Linux o macOS, serve solo Python 3), dalla radice del tuo clone:
 
 ```
-curl -sSfL https://raw.githubusercontent.com/neo1777/vps1777/74a4c9ea48cd8ff0869578dbfeca0f224d5043b4/security/check_dati_personali.py -o /tmp/check_dati_personali.py
+curl -sSfL https://raw.githubusercontent.com/neo1777/vps1777/ea62c6dbd3a2be3955ad49de462db8dabd4a1f96/security/check_dati_personali.py -o /tmp/check_dati_personali.py
 git fetch origin main
 python3 /tmp/check_dati_personali.py --base origin/main
 ```
