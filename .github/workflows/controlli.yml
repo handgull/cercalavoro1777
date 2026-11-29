@@ -1,0 +1,25 @@
+# I due controlli che girano su ogni pull request e su main.
+# Le action sono di vps1777, fissate all'impronta del commit della versione (un tag si può spostare).
+# Che cosa vedono e che cosa no: CONTRIBUTING.md, «I controlli automatici».
+name: controlli
+on:
+  pull_request:          # mai pull_request_target: farebbe girare il codice di chi contribuisce coi permessi del repo
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  anti-leak:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: neo1777/vps1777/.github/actions/anti-leak@74a4c9ea48cd8ff0869578dbfeca0f224d5043b4 # v0.98.31 di vps1777
+  dati-personali:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: neo1777/vps1777/.github/actions/dati-personali@74a4c9ea48cd8ff0869578dbfeca0f224d5043b4 # v0.98.31 di vps1777

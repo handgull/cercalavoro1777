@@ -1,0 +1,11 @@
+{
+  "file_vietati": ["STATO.md", "Tracker_candidature*.xlsx", "token.txt", "*.pdf"],
+  "non_guardare": ["guida/guida.pdf"],
+  "perche": {
+    "STATO.md": "lo stato personale di chi cerca lavoro: resta sul suo PC",
+    "Tracker_candidature*.xlsx": "il tracker personale delle candidature",
+    "token.txt": "un gettone di accesso non entra mai",
+    "*.pdf": "un PDF nuovo il controllo non lo legge, e qui spesso è un curriculum: lo guarda chi unisce",
+    "guida/guida.pdf": "la guida impaginata già presente: la controlla chi la pubblica"
+  }
+}
