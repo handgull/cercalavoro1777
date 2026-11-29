@@ -27,7 +27,7 @@ Chi unisce la pull request si fa la stessa domanda, ogni volta. Se trovi un dato
 Su ogni pull request, e su `main` dopo ogni unione, girano due controlli. Quando trovano qualcosa dicono in che file, e il dato non lo stampano mai per intero.
 
 - **Dati personali.** Sui file di testo guarda solo le righe che la pull request aggiunge; un foglio di calcolo o un documento (`.xlsx`, `.docx`, `.odt`) lo rilegge intero, anche nelle parti che c'erano già. Vede mail, numeri di telefono (col prefisso internazionale, o cellulari italiani), link a profili nella forma `linkedin.com/in/…`, `wa.me/…` e `facebook.com/profile.php?id=…`, codici fiscali e IBAN veri (con il carattere di controllo giusto), anche nei nomi dei file. Gli indirizzi sui domini riservati agli esempi, come `example.org`, non scattano.
-- **Credenziali e tracce di lavoro**, su tutti i file di testo del repository come sono nella pull request. Vede chiavi e gettoni d'accesso di forma nota, export di conversazioni riconoscibili dal nome del file (`.jsonl`, `AAAA-MM-GG-HHMMSS-….txt`), database, indirizzi IPv4 pubblici. Considera sospette anche alcune cartelle che sui server tengono segreti (`onboarding/`, `backups/`, `releases/`, `var/`, `secrets/`): se ti serve una cartella con uno di questi nomi, chiedi prima in una issue.
+- **Credenziali e tracce di lavoro**, su tutti i file di testo del repository come sono nella pull request. Vede chiavi e gettoni d'accesso di forma nota, export di conversazioni riconoscibili dal nome del file (`.jsonl`, `AAAA-MM-GG-HHMMSS-….txt`), database, indirizzi IPv4 pubblici. Considera sospette anche alcune cartelle che sui server tengono segreti (`onboarding/`, `backups/`, `releases/`, `var/`, `secrets/`): se ti serve una cartella con uno di questi nomi, chiedi prima in una issue. Chi cura il repository può dichiarare `onboarding/` e `releases/` in `.anti-leak.json` (chiave `cartelle_ammesse`); le altre no.
 
 Diventano rossi anche se il contenuto è innocuo:
 
@@ -41,7 +41,7 @@ Una pull request che cambia `.github/` va letta con più attenzione: i controlli
 Per provare il controllo dei dati personali sul tuo PC prima di aprire la pull request (Linux o macOS, serve solo Python 3), dalla radice del tuo clone:
 
 ```
-curl -sSfL https://raw.githubusercontent.com/neo1777/vps1777/74a4c9ea48cd8ff0869578dbfeca0f224d5043b4/security/check_dati_personali.py -o /tmp/check_dati_personali.py
+curl -sSfL https://raw.githubusercontent.com/neo1777/vps1777/ea62c6dbd3a2be3955ad49de462db8dabd4a1f96/security/check_dati_personali.py -o /tmp/check_dati_personali.py
 git fetch origin main
 python3 /tmp/check_dati_personali.py --base origin/main
 ```
