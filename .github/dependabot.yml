@@ -1,0 +1,7 @@
+# Propone una volta al mese le impronte nuove delle action del workflow (le unisce chi cura il repo, dopo averle lette).
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly

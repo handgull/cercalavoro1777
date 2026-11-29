@@ -24,19 +24,29 @@ Chi unisce la pull request si fa la stessa domanda, ogni volta. Se trovi un dato
 
 ## I controlli automatici
 
-Su ogni pull request girano due controlli. Quando trovano qualcosa dicono dove, e non stampano mai il dato per intero.
+Su ogni pull request, e su `main` dopo ogni unione, girano due controlli. Quando trovano qualcosa dicono in che file, e il dato non lo stampano mai per intero.
 
-- **Dati personali**, solo sulle righe che la pull request aggiunge. Vede mail, numeri di telefono (col prefisso internazionale, o cellulari italiani), link al profilo di una persona (LinkedIn, WhatsApp, Facebook), codici fiscali e IBAN, anche dentro fogli di calcolo e documenti di Word e nei nomi dei file. Gli indirizzi sui domini riservati agli esempi, come `example.org`, non scattano.
-- **Credenziali e tracce di lavoro**, su tutti i file del repository come sono nella pull request. Vede chiavi e gettoni d'accesso di forma nota, export di conversazioni, database, indirizzi IP pubblici.
+- **Dati personali.** Sui file di testo guarda solo le righe che la pull request aggiunge; un foglio di calcolo o un documento (`.xlsx`, `.docx`, `.odt`) lo rilegge intero, anche nelle parti che c'erano già. Vede mail, numeri di telefono (col prefisso internazionale, o cellulari italiani), link a profili nella forma `linkedin.com/in/…`, `wa.me/…` e `facebook.com/profile.php?id=…`, codici fiscali e IBAN veri (con il carattere di controllo giusto), anche nei nomi dei file. Gli indirizzi sui domini riservati agli esempi, come `example.org`, non scattano.
+- **Credenziali e tracce di lavoro**, su tutti i file di testo del repository come sono nella pull request. Vede chiavi e gettoni d'accesso di forma nota, export di conversazioni riconoscibili dal nome del file (`.jsonl`, `AAAA-MM-GG-HHMMSS-….txt`), database, indirizzi IPv4 pubblici. Considera sospette anche alcune cartelle che sui server tengono segreti (`onboarding/`, `backups/`, `releases/`, `var/`, `secrets/`): se ti serve una cartella con uno di questi nomi, chiedi prima in una issue.
 
-Si fermano sempre, anche se il contenuto è innocuo:
+Diventano rossi anche se il contenuto è innocuo:
 
-- **un PDF nuovo.** Il controllo non sa leggerlo, e qui un PDF è spesso un curriculum: lo guarda a mano chi unisce. La guida già presente, `guida/guida.pdf`, resta com'è.
-- **i file che non entrano mai**: `STATO.md`, il tracker delle candidature, `token.txt` (l'elenco è in `.dati-personali.json`).
+- **con un PDF nuovo.** Il controllo non sa leggerlo, e qui un PDF è spesso un curriculum: lo guarda a mano chi unisce. La guida già presente, `guida/guida.pdf`, non viene letta: una pull request che la cambia va guardata a mano.
+- **con i file che non entrano mai**: `STATO.md`, il tracker delle candidature, `token.txt`, scritti con le maiuscole o le minuscole (l'elenco è in `.dati-personali.json`).
 
-Cosa non vedono: nomi di persone, storie che fanno riconoscere qualcuno, telefoni fissi senza prefisso, il contenuto delle immagini. Un verde vuol dire «niente che abbia quella forma», non «nessun dato personale»: è un aiuto, non una garanzia, e la domanda qui sopra resta.
+Cosa non vedono: nomi di persone, storie che fanno riconoscere qualcuno, una conversazione col tuo assistente incollata in un file qualunque, telefoni fissi senza prefisso, profili scritti in altre forme, il contenuto di PDF e immagini, i vecchi `.doc`. Un verde vuol dire «niente che abbia quella forma», non «nessun dato personale»: è un aiuto, non una garanzia, e la domanda qui sopra resta.
 
 Una pull request che cambia `.github/` va letta con più attenzione: i controlli girano come sono scritti nella pull request stessa.
+
+Per provare il controllo dei dati personali sul tuo PC prima di aprire la pull request (Linux o macOS, serve solo Python 3), dalla radice del tuo clone:
+
+```
+curl -sSfL https://raw.githubusercontent.com/neo1777/vps1777/74a4c9ea48cd8ff0869578dbfeca0f224d5043b4/security/check_dati_personali.py -o /tmp/check_dati_personali.py
+git fetch origin main
+python3 /tmp/check_dati_personali.py --base origin/main
+```
+
+Esce 0 se non trova niente, 1 se trova qualcosa da guardare, 2 se non ha potuto guardare. È lo stesso giro della pull request: legge `.dati-personali.json` da `main`, non dal tuo ramo.
 
 ## Come
 
