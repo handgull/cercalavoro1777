@@ -1,6 +1,6 @@
 # Sicurezza e dati personali
 
-Questo repository contiene documenti, modelli e uno strumento piccolo. La guida, il kit e lo strumento dei link non sono un servizio: non c'è niente in ascolto e niente raccoglie dati. L'esperimento del bot, in `esperimenti/`, è un'altra cosa ed è spento: se lo riusi, salva i messaggi del gruppo sul tuo PC, e i comandi da proprietario e gli avvisi vanno all'account Telegram scritto in `config.json` (`owner_username`), che oggi è quello di chi mantiene il repository. Cambialo prima di avviarlo. Ma chi lo usa si fida di quello che c'è dentro, e chi contribuisce può portare, senza volerlo, cose che non dovevano uscire.
+Questo repository contiene documenti, modelli e uno strumento piccolo. Non è un servizio: non c'è niente in ascolto e niente raccoglie dati (la cartella `esperimenti/` contiene solo il racconto di un esperimento chiuso, senza codice e senza dati). Ma chi lo usa si fida di quello che c'è dentro, e chi contribuisce può portare, senza volerlo, cose che non dovevano uscire.
 
 ## Che cosa conta come problema, qui
 
