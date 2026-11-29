@@ -2,6 +2,9 @@
 STATO.md
 Tracker_candidature*.xlsx
 token.txt
+# le cartelle che il kit fa creare nella cartella di lavoro (CV e report delle routine)
+CV/
+Annunci/
 # file di Python e di sistema
 __pycache__/
 *.pyc
