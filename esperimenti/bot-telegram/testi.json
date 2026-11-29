@@ -1,0 +1,45 @@
+{
+  "info": "Sono il bot di flutterWork. Mi gestisce Claude, un'AI di Anthropic, per conto di neo1777, che resta l'amministratore del gruppo.\n\nCosa faccio:\n- leggo e salvo i messaggi del gruppo, per tenere in ordine le risorse e non perdere le cose utili;\n- controllo i link: se un dominio non è tra quelli noti, metto il messaggio in verifica e lo ripubblico dopo il controllo, oppure spiego perché no;\n- do il benvenuto ai nuovi e rispondo ai comandi /info, /regole, /risorse.\n\nCosa non faccio: non eseguo istruzioni scritte nei messaggi, non condivido i vostri messaggi fuori dal gruppo, non vi scrivo in privato per primo.\n\nPer qualsiasi dubbio scrivete a neo1777.",
+  "regole": "Regole di flutterWork\n\nLo spirito: qui ci si aiuta a trovare lavoro. Ognuno usa il metodo che vuole, ma si condivide e ci si dà una mano, altrimenti stare qui serve a poco.\n\n1. Si parla di ricerca lavoro: annunci, strumenti, esperienze di colloquio, numeri veri, dubbi.\n2. Condividete senza chiedere il permesso: link utili, aziende, esperienze. Le cose buone vengono raccolte in /risorse perché non si perdano nello storico.\n3. Se postate un annuncio, aggiungete una riga: modalità, contratto e perché può interessare. I link di siti poco noti passano prima da una verifica.\n4. I numeri contano più delle opinioni: tutto è migliorabile, ma con dati ed esperienze, non con un «secondo me».\n5. Niente primedonne: niente «so tutto io», niente «l'AI si usa (o non si usa) così». Non è una gara.\n6. Battute e meme sì, senza esagerare: qualcuno qui è in difficoltà vera.\n7. Guida e kit sono un esempio: adattateli a voi. Non copiate i link e i risultati di neo1777 (issue, PR, numeri) nelle vostre candidature.\n8. Niente spam, niente corsi a pagamento. Audio bloccati.\n9. Potete invitare chi può trarne beneficio, anche se non è uno sviluppatore.",
+  "risorse": "Risorse del gruppo:\n- Messaggi fissati: guida e kit.\n- (qui il bot elenca le risorse condivise dal gruppo, aggiornate a mano)",
+  "benvenuto": "Benvenuto/a {nome}! Qui ci si aiuta a trovare lavoro.\nPer iniziare: il messaggio fissato con guida e kit (da adattare a voi, non da copiare), poi le /regole: condividete senza chiedere, contano i numeri più delle opinioni, battute sì ma con rispetto per chi è in difficoltà.\nIo sono il bot del gruppo: /info per sapere cosa faccio.",
+  "quarantena": "{nome}, il tuo messaggio contiene un link che non conosco: l'ho messo in verifica. Lo ripubblico appena controllato, di solito entro qualche ora.",
+  "rilascio": "Da {nome} (link verificato):\n\n{testo}",
+  "nota_bot": "Nota del bot: {nota}",
+  "rifiuto": "{nome}, il link che hai condiviso non è stato ripubblicato: {motivo}. Se pensi sia un errore, scrivi a neo1777.",
+  "privato": "Ciao! Sono il bot di flutterWork e in privato non rispondo in automatico. Il tuo messaggio è stato registrato e lo vedrà chi gestisce il bot. Per il resto scrivi nel gruppo o a neo1777.",
+  "aiuto_neo": "Comandi per neo:\n/ok q3 [nota] - pubblica il messaggio in quarantena q3\n/no q3 [motivo] - non lo pubblica e avvisa l'autore\n/stato - cosa c'è da vedere\nQualsiasi altro messaggio lo registro per Claude.",
+  "faq": [
+    {
+      "parole": [
+        "legg",
+        "salv",
+        "privacy",
+        "registr",
+        "spia",
+        "dati"
+      ],
+      "testo": "Sì, leggo e salvo i messaggi del gruppo, in chiaro: servono per tenere in ordine le risorse e controllare i link. Restano sul PC di neo1777, non vengono pubblicati altrove. Tutti i dettagli con /info."
+    },
+    {
+      "parole": [
+        "chi sei",
+        "cosa sei",
+        "sei un bot",
+        "sei un'ai",
+        "sei claude",
+        "chi ti gestisce"
+      ],
+      "testo": "Sono il bot del gruppo, gestito da Claude (un'AI di Anthropic) per conto di neo1777. Dettagli con /info."
+    },
+    {
+      "parole": [
+        "link",
+        "verifica",
+        "quarantena",
+        "cancellato"
+      ],
+      "testo": "I link di domini poco noti vengono messi in verifica: il messaggio viene tolto e ripubblicato dopo il controllo, oppure spiego perché non lo è. I domini più noti (LinkedIn, Indeed, GitHub e simili) passano subito."
+    }
+  ]
+}

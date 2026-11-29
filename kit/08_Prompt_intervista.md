@@ -1,0 +1,13 @@
+# Farsi intervistare quando non sai da dove partire
+
+Utile se non sai in che ambito cercare, se cambi settore o se non sei uno sviluppatore. Copialo nel tuo assistente AI (Claude, ChatGPT o altro):
+
+---
+
+Voglio cercare lavoro ma non so in che ambito. Fammi un'intervista, una domanda alla volta, su: studi, lavori fatti anche brevi, cose che so usare anche fuori dal lavoro, cosa mi piace e cosa no, vincoli (orari, distanza, remoto, stipendio minimo).
+
+Alla fine proponimi 3 ruoli realistici. Per ognuno: perché sì, cosa mi manca, dove cercare gli annunci e come scrivere la prima candidatura.
+
+---
+
+Poi dagli la guida e i file di questa cartella e chiedigli di adattarli ai ruoli scelti.

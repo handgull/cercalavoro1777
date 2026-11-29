@@ -1,0 +1,21 @@
+# Prompt — Ricerca leggera (mar-ven 12:30)
+
+---
+
+Sei la ricerca LEGGERA quotidiana per <NOME>. Servi ad arrivare tra i primi sugli annunci appena pubblicati: poche query, niente outreach.
+
+PRIMA: leggi `<CARTELLA>\STATO.md`, sezione 1 e il riquadro più recente della sezione 6. Controlla con list_sessions che non giri un'altra routine. Se `Annunci/Leggera_<oggi>.md` esiste già, cerca solo il delta.
+
+RICERCA 1 — LinkedIn: Italia, remoto, ultime 48 ore, al massimo 5 query (<le tue>). Leggi per intero al massimo 10 annunci.
+RICERCA 2 — <un portale>: solo annunci di oggi o di ieri, al massimo 4 schede.
+RICERCA 3 — Avvisi nelle mail delle ultime 24 ore, nelle due caselle (account verificato dal titolo della scheda; la mail di lavoro mai). Leggi oggetto e anteprima; apri al massimo 5 annunci. In testa al report: avvisi di sicurezza dell'account, risposte di persone, mail «candidatura visualizzata».
+
+DOPPIONI: cerca nel tracker per link E coppia azienda+ruolo. Già inviato → «visto anche su …», non riproporlo.
+
+FILTRI nell'ordine di STATO sez. 1. Leggi anche i campi strutturati: se dicono determinato, P.IVA o somministrazione, scarta anche se il testo non lo dice.
+
+OUTPUT: `Annunci/Leggera_<GG-MM-AAAA>.md` con fonti e query usate; per ogni annuncio valido: link, azienda, ruolo, modalità e RAL lette, contratto, CV da usare, canale diretto, domanda da fare se c'è un dubbio. Righe nel foglio Annunci (regole STATO sez. 3). Se non trovi niente il file lo dice, con le query usate. Aggiorna STATO solo se trovi qualcosa: una riga nel riquadro più recente.
+
+NON FARE: niente invii, mail, messaggi, moduli, account, password, prove gratuite, captcha; mai la mail di lavoro.
+
+Chiudi in chat con massimo cinque righe.
